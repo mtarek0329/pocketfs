@@ -1,4 +1,4 @@
-# Virtual File System
+# PocketFS
 
 A simulated file system with a desktop interface. University team project for an operating systems course.
 
